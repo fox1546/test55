@@ -337,6 +337,8 @@ void LayoutControls(HWND hWnd)
     nX += 30 + 5;
 
     SetWindowPos(g_hMethodCombo, nullptr, nX, nY, nComboWidth, nControlHeight, SWP_NOZORDER);
+    SendMessageW(g_hMethodCombo, CB_SETDROPPEDWIDTH, nComboWidth, 0);
+    SendMessageW(g_hMethodCombo, CB_SETDROPPEDHEIGHT, 200, 0);
     nX += nComboWidth + 10;
 
     SetWindowPos(g_hSendButton, nullptr, nX, nY, nButtonWidth, nControlHeight, SWP_NOZORDER);
